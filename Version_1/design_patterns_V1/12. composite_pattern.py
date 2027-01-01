@@ -53,7 +53,7 @@ class File(FileSystemItem):
 class Folder(FileSystemItem):
     def __init__(self, name: str):
         self._name = name
-        self._children = []
+        self._children : list[FileSystemItem] = []
 
     def add(self, item: FileSystemItem):
         self._children.append(item)

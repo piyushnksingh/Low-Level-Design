@@ -1,6 +1,5 @@
 from abc import ABC, abstractmethod
 
-
 class IMediator(ABC):
     @abstractmethod
     def send_all(self, sender: str, msg: str):
@@ -109,6 +108,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
-

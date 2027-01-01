@@ -1,4 +1,3 @@
-
 from abc import ABC, abstractmethod
 
 
@@ -78,7 +77,9 @@ class IDocumentReader(ABC):
 class RealDocumentReader(IDocumentReader):
     def unlock_pdf(self, file_path, password):
         print(f"[RealDocumentReader] Unlocking PDF at: {file_path}")
-        print(f"[RealDocumentReader] PDF unlocked successfully with password: {password}")
+        print(
+            f"[RealDocumentReader] PDF unlocked successfully with password: {password}",
+        )
         print("[RealDocumentReader] Displaying PDF content...")
 
 
@@ -96,7 +97,9 @@ class DocumentProxy(IDocumentReader):
     def unlock_pdf(self, file_path, password):
         # Protection Proxy: Checks authorization before forwarding.
         if not self.user.premium_membership:
-            print("[DocumentProxy] Access denied. Only premium members can unlock PDFs.")
+            print(
+                "[DocumentProxy] Access denied. Only premium members can unlock PDFs.",
+            )
             return
 
         self.real_reader.unlock_pdf(file_path, password)

@@ -1,10 +1,3 @@
-class DatabaseMemento:
-    def __init__(self, db_data):
-        self._data = db_data.copy()
-
-    def get_state(self):
-        return self._data.copy()
-
 class Database:
     def __init__(self):
         self.records = {}
@@ -51,6 +44,13 @@ class Database:
                 print(f"{key} = {value}")
 
         print("-----------------------------\n")
+
+class DatabaseMemento:
+    def __init__(self, db_data):
+        self._data = db_data.copy()
+
+    def get_state(self):
+        return self._data.copy()
 
 # Caretaker - Manages the memento (transaction manager)
 class TransactionManager:

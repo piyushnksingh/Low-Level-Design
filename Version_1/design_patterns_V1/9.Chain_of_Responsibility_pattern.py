@@ -64,6 +64,8 @@
 # The sender doesn't need to know which handler
 # will ultimately process the request.
 
+
+"""
 from abc import ABC, abstractmethod
 
 class MoneyHandler(ABC):
@@ -204,9 +206,9 @@ def main():
     thousand_handler.dispense(amount)
 
 
-# if __name__ == "__main__":
-#     main()
-
+if __name__ == "__main__":
+    main()
+"""
 
 # ------------------------------ OPTIMIZED CODE -----------------------------------------------
 class MoneyHandler:

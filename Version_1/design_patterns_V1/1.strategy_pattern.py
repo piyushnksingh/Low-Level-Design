@@ -138,7 +138,7 @@ class SameDayDelivery(DeliveryStrategy):
         return 200
 
 
-class DeliveryService():
+class DeliveryService:
     def __init__(self, delivery_strategy : DeliveryStrategy):
         self.delivery_strategy = delivery_strategy
 

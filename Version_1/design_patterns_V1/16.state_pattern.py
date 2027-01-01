@@ -1,4 +1,5 @@
 """
+MUST READ : https://chatgpt.com/share/6b379f75-ed5c-83ec-896c-27f03f411de1
 STATE DESIGN PATTERN
 
 Definition:
